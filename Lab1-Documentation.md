@@ -28,6 +28,7 @@
 ***
 
 **5. Class Diagram For School Library manangement System:**
+We have created the class diagram for the School Library Management System.
 
 ***
 
