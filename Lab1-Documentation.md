@@ -74,10 +74,12 @@ This page displays the Documentation of our project.
 
 ***
 
+We first open git desktop. Navigate to the local folder where the repository is cloned. Here we add two folders named Source and Destination and then the changes are shown in git desktop. Summary is compulsory for any commit. After typing in the summary we commit the changes and then push it to the remote repository. Now when we open Git Hub we get to see the folders in there.
 
 **3.Creation of MileStones and Issues:**
 
 ***
+
 
 **4. Contribution Chart**
 
