@@ -1,17 +1,17 @@
 **Team Members:**
 
-**Name **: Aashish Thota 
+**Name ** : Aashish Thota 
 
 **Class ID** : 51
 
-**Name **: Venkata Sai Teja
+**Name ** : Venkata Sai Teja
 
 **Class ID** : 58
 
 **Team Number:** 10-2
 
 
-****1. Web Application: ****
+**1. Web Application** : 
 
 ***
 a) Developed Login Page using AgularJS and OAUTH. Here the User can also login using gmail and facebook or register him self and create a new account in the website.
@@ -76,6 +76,7 @@ This page displays the Documentation of our project.
 
 We first open git desktop. Navigate to the local folder where the repository is cloned. Here we add two folders named Source and Destination and then the changes are shown in git desktop. Summary is compulsory for any commit. After typing in the summary we commit the changes and then push it to the remote repository. Now when we open Git Hub we get to see the folders in there.
 
+
 **3.Creation of MileStones and Issues:**
 
 ***
@@ -117,9 +118,16 @@ We have created the class diagram for the School Library Management System.
 
 ***
 
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(59).png?raw=true)
 
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(60).png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(61).png?raw=true)
 
 **6. References**
-* Google
 
 ***
+
+[Google Knowledge Graph](https://developers.google.com/knowledge-graph/how-tos/search-widget)
+
+[Google Image Search](https://developers.google.com/custom-search/docs/overview)
