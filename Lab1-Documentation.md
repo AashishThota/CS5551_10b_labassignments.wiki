@@ -59,12 +59,21 @@ This is the google image search Api page where we give a search term and we get 
 
 ![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/lab1_mile3/lab1/lab1_mile1_%231/photos/Screenshot%20(48).png?raw=true)
 
+This is where we type search term
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(49).png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(50).png?raw=true)
+
 This page displays the Documentation of our project.
 
 ![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/lab1_mile3/lab1/lab1_mile1_%231/photos/Screenshot%20(46).png?raw=true)
+
+
 **2. Created Source and Destination Folders under CS5551_10b_labassignments**
 
 ***
+
 
 **3.Creation of MileStones and Issues:**
 
