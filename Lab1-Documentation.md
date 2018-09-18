@@ -79,19 +79,45 @@ We first open git desktop. Navigate to the local folder where the repository is 
 **3.Creation of MileStones and Issues:**
 
 ***
+We created 6 issues for the current lab work.
 
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(51).png?raw=true)
+
+And we divided 6 issues into three MileaStones.
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(58).png?raw=true)
+
+After Completion of each issue we closed it .
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(52).png?raw=true)
 
 **4. Contribution Chart**
 
 ***
 
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(57).png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(53).png?raw=true)
+
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(54).png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab1/lab1_mile1_%231/photos/Screenshot%20(56).png?raw=true)
+
 **5. Class Diagram For School Library manangement System:**
+
+***
+
+
 We have created the class diagram for the School Library Management System.
 
 ![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/home_page/lab1/school%20library%20system.png)
 
+**JSLint ScreenShots** :
 
 ***
+
+
 
 **6. References**
 * Google
