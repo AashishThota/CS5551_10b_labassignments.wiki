@@ -82,7 +82,7 @@ Vi)Created an issue for Ionic application Video Search Page
 
 ![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot%20(80).png?raw=true)
 
-**Burndown Charts ** :
+**Burndown Charts** :
 
 ***
 MILESTONE-1: Android
@@ -91,7 +91,7 @@ MILESTONE-1: Android
 
 MILESTONE-2: IONIC 
 
-![](![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot%20(76).png?raw=true))
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot%20(76).png?raw=true)
 
 **Contribution Chart** :
  
