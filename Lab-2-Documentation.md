@@ -59,7 +59,21 @@ Code
 
 i)Created a Sensitivity application which parses the text provided in the text field and gives the sensitivity of the text. i.e. It gives the values of negative sensitivity and positive sensitivity.
 
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot%20(35).png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot%20(36).png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot%20(37).png?raw=true)
+
+
 ii)created a video Search application using youtube Api where the user types in the search term about the video he wants to search and the application gives 10 results of the relevant video and then user can select any one to play the video.
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot_20181013-003400.png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot_20181013-003403.png?raw=true)
+
+![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot_20181013-003413.png?raw=true)
+
 
 **Issues** :
 
@@ -101,5 +115,6 @@ MILESTONE-2: IONIC
 **Video Links** :
 
 ***
-Task-1 : 
-Task-2 : 
+Task-1 : [Android Video](https://youtu.be/T-Ap4aATp0E)
+
+Task-2 : [ IONIC Video](https://youtu.be/ZC_G5V1TTZk)
