@@ -1,10 +1,10 @@
 **Team Members:**
 
-**Name ** : Aashish Thota 
+**Name** : Aashish Thota 
 
 **Class ID** : 51
 
-**Name ** : Venkata Sai Teja
+**Name** : Venkata Sai Teja
 
 **Class ID** : 58
 
@@ -15,6 +15,7 @@
 ***
 
 **TASK-1** : Create an Android Application with login and register activity and also embed an machine learning api.
+
 **TASK-2** : Create an Ionic Application using a Knowledge Based Api and webservice with any of the cordova-plugin.
 
 **CODE LINK** :
@@ -22,7 +23,9 @@
 ***
 
 **Task-1** : [Android Application](https://github.com/AashishThota/CS5551_10b_labassignments/tree/master/lab2/android)
+
 **Task-2** : [IONIC APPLICATION](https://github.com/AashishThota/CS5551_10b_labassignments/tree/master/lab2/Ionic)
+
 
 
 **Task-1** : **Android Application**
@@ -49,6 +52,7 @@ Code
 
 ![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot_20181012-232524.png?raw=true)
 
+
 **Task-2** : **Ionic Application**
 
 ***
@@ -61,10 +65,15 @@ ii)created a video Search application using youtube Api where the user types in 
 
 ***
 i) Created Login Issue
+
 ii) Created Registration Issue
+
 iii)Created Home page Issue
+
 iv)Created IBM Watson Visual Recognition Api Issue
+
 v)Created an issue for Ionic application Sensitivity page
+
 Vi)Created an issue for Ionic application Video Search Page
 
 ![](https://github.com/AashishThota/CS5551_10b_labassignments/blob/master/lab2/photos/Screenshot%20(78).png?raw=true)
