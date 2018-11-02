@@ -109,6 +109,10 @@ https://drive.google.com/open?id=17J-BXgZnTNYAffAVT8pLO9xjBBJVuzi7
 https://socket.io/docs/
 
 
+**Web Application Link :** 
 
+***
 
+The application was deployed on heroku.
+[ Application Link](https://lit-meadow-61398.herokuapp.com/)
 
